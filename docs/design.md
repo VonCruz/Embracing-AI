@@ -1,0 +1,3 @@
+# Design decisions
+
+The baseline deliberately avoids external inference providers to make the demo reproducible offline. The matching engine is independent of the transport layer and can be evaluated with fixed fixtures. Exact token overlap is interpretable but cannot recognize synonyms or complementary skills. A future semantic model should be evaluated against this baseline using consented, representative feedback and documented metrics. The demo has no storage of real user information or write endpoints. For production, add access control, input validation, rate limiting, secure deployment and a data-retention policy.

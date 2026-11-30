@@ -1,0 +1,48 @@
+[
+  {
+    "id": "p2",
+    "name": "Sam (synthetic)",
+    "score": 0.8667,
+    "components": {
+      "goals": 1.0,
+      "interests": 1.0,
+      "skills": 0.3333333333333333
+    },
+    "shared_goals": [
+      "climate tech",
+      "prototype"
+    ],
+    "shared_interests": [
+      "open source",
+      "sustainability"
+    ]
+  },
+  {
+    "id": "p3",
+    "name": "Jordan (synthetic)",
+    "score": 0.2667,
+    "components": {
+      "goals": 0.3333333333333333,
+      "interests": 0.3333333333333333,
+      "skills": 0.0
+    },
+    "shared_goals": [
+      "prototype"
+    ],
+    "shared_interests": [
+      "open source"
+    ]
+  },
+  {
+    "id": "p4",
+    "name": "Casey (synthetic)",
+    "score": 0.0,
+    "components": {
+      "goals": 0.0,
+      "interests": 0.0,
+      "skills": 0.0
+    },
+    "shared_goals": [],
+    "shared_interests": []
+  }
+]

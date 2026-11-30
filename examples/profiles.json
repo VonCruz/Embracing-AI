@@ -1,0 +1,6 @@
+[
+ {"id":"p1","name":"Alex (synthetic)","skills":["python","data analysis"],"goals":["climate tech","prototype"],"interests":["open source","sustainability"]},
+ {"id":"p2","name":"Sam (synthetic)","skills":["python","design"],"goals":["climate tech","prototype"],"interests":["sustainability","open source"]},
+ {"id":"p3","name":"Jordan (synthetic)","skills":["javascript","design"],"goals":["prototype","education"],"interests":["open source","learning"]},
+ {"id":"p4","name":"Casey (synthetic)","skills":["finance"],"goals":["financial literacy"],"interests":["investing"]}
+]
